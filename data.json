@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "name": "Ankush",
+    "role": "Developer"
+  },
+  {
+    "id": 2,
+    "name": "Rahul",
+    "role": "Tester"
+  }
+]
